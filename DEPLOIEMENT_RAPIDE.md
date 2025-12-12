@@ -1,52 +1,56 @@
-# 🚀 Déploiement AWS - Instructions rapides
+# Deploiement AWS Amplify - RESUME EXECUTIF
 
-## ⚡ Démarrage rapide
+## Identifiants
 
-### 1. Installer Git (5 min)
-- Télécharger : https://git-scm.com/download/win
-- Installer avec options par défaut
-- Redémarrer le terminal
+- **AWS Email** : omar.oza.gest@gmail.com
+- **AWS Password** : Omazao_1985162500
+- **User type** : Root user
 
-### 2. Exécuter le script (1 min)
-```powershell
-.\install-git.ps1
-```
+---
 
-### 3. Créer repository GitHub (5 min)
-- https://github.com/new
-- Nom : `schema-services-website`
-- Ne PAS cocher "Initialize with README"
+## 3 ETAPES SIMPLES
 
-### 4. Push le code (2 min)
+### 1. Creer GitHub Repository (5 min)
+
 ```bash
-git remote add origin https://github.com/VOTRE-USERNAME/schema-services-website.git
-git branch -M main
-git push -u origin main
+# Ouvrir : https://github.com/new
+# Nom : schema-services-website
+# NE PAS cocher "Add a README file"
 ```
 
-### 5. Configurer AWS Amplify (15 min)
-- https://console.aws.amazon.com/amplify
-- Créer app → Connecter GitHub
-- Ajouter variables :
-  - `NEXT_PUBLIC_GA_MEASUREMENT_ID` = `G-LC9WXJ0DW3`
-  - `NEXT_PUBLIC_SITE_URL` = `https://www.schemaservices.fr`
-- Déployer
+### 2. Push le code (2 min)
 
-### 6. Configurer le domaine
-- Amplify → Domain management
-- Ajouter `schemaservices.fr`
-- Suivre instructions DNS
+```powershell
+.\scripts\setup-github.ps1
+```
 
----
+### 3. Deployer sur AWS (10 min)
 
-## 📚 Guides détaillés
-
-- **Guide complet** : `GUIDE_INSTALLATION_COMPLET.md`
-- **Déploiement AWS** : `docs/GUIDE_DEPLOIEMENT_AWS.md`
-- **Plan d'action** : `PLAN_DEPLOIEMENT.md`
+1. **Ouvrir** : https://console.aws.amazon.com/amplify
+2. **Se connecter** avec vos identifiants
+3. **"New app"** -> **"Host web app"**
+4. **Connecter GitHub** -> Selectionner `schema-services-website`
+5. **Variables d'environnement** :
+   - `NEXT_PUBLIC_GA_MEASUREMENT_ID` = `G-LC9WXJ0DW3`
+   - `NEXT_PUBLIC_SITE_URL` = `https://www.schemaservices.fr`
+6. **"Save and deploy"**
+7. **Attendre 5-10 minutes**
 
 ---
 
-**Temps total estimé : ~1 heure (sans propagation DNS)**
+## URLs IMPORTANTES
 
+- **GitHub** : https://github.com/new
+- **AWS Console** : https://console.aws.amazon.com/
+- **AWS Amplify** : https://console.aws.amazon.com/amplify
 
+---
+
+## Documentation
+
+- **Guide detaille** : `DEPLOIEMENT_IMMEDIAT.md`
+- **Guide complet** : `DEPLOIEMENT_COMPLET.md`
+
+---
+
+**Commencez maintenant !**
