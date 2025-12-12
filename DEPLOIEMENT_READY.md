@@ -1,60 +1,85 @@
-# 🚀 Déploiement AWS - Prêt à démarrer
+# DEPLOIEMENT AWS AMPLIFY - RESUME FINAL
 
-## ✅ État actuel
+## ✅ CE QUI EST PRET
 
-- ✅ Site créé et fonctionnel en local
-- ✅ Build testé et réussi
-- ✅ Configuration Amplify prête (`amplify.yml`)
-- ⏳ Git à initialiser
-- ⏳ Repository à créer
-- ⏳ AWS Amplify à configurer
+- ✅ Git installe et configure
+- ✅ Repository local initialise (4 commits)
+- ✅ AWS CLI installe
+- ✅ Scripts d'automatisation crees
+- ✅ Guides de deploiement complets
 
 ---
 
-## 📋 Actions immédiates
+## 🚀 3 ETAPES POUR DEPLOYER
 
-### Option 1 : Vous avez Git installé
+### ETAPE 1 : Creer repository GitHub (5 min)
 
-Exécutez ces commandes dans le terminal :
+1. **Ouvrir** : https://github.com/new
+2. **Nom** : `schema-services-website`
+3. **NE PAS** cocher "Add a README file"
+4. **Creer** le repository
+5. **Copier l'URL** du repository
 
-```bash
-# Initialiser Git
-git init
-git add .
-git commit -m "Initial commit - Schema Services"
+### ETAPE 2 : Push le code (2 min)
 
-# Créer un repository sur GitHub (ou GitLab/Bitbucket)
-# Puis :
-git remote add origin <URL_DU_REPO>
-git branch -M main
-git push -u origin main
+```powershell
+.\scripts\setup-github.ps1
 ```
 
-### Option 2 : Git n'est pas installé
+Entrez l'URL du repository quand demande.
 
-1. **Installer Git** : https://git-scm.com/download/win
-2. Redémarrer le terminal
-3. Relancer les commandes ci-dessus
+### ETAPE 3 : Deployer sur AWS Amplify (10 min)
 
----
-
-## 🎯 Après avoir push le code
-
-1. **Aller sur AWS Amplify** : https://console.aws.amazon.com/amplify
-2. **Créer une nouvelle app**
-3. **Connecter votre repository Git**
-4. **Configurer les variables d'environnement**
-5. **Déployer !**
-
----
-
-## 📚 Documentation
-
-- **Guide étape par étape** : `DEPLOIEMENT_ETAPES.md`
-- **Guide complet AWS** : `docs/GUIDE_DEPLOIEMENT_AWS.md`
+1. **Ouvrir** : https://console.aws.amazon.com/amplify
+2. **Se connecter** :
+   - Email : `omar.oza.gest@gmail.com`
+   - Mot de passe : `Omazao_1985162500`
+   - User type : **Root user**
+3. **"New app"** -> **"Host web app"**
+4. **Connecter GitHub** :
+   - Choisir "GitHub"
+   - Autoriser l'acces
+   - Selectionner `schema-services-website`
+   - Branche : `master` (ou `main`)
+5. **Variables d'environnement** :
+   - `NEXT_PUBLIC_GA_MEASUREMENT_ID` = `G-LC9WXJ0DW3`
+   - `NEXT_PUBLIC_SITE_URL` = `https://www.schemaservices.fr`
+6. **"Save and deploy"**
+7. **Attendre 5-10 minutes**
 
 ---
 
-**Dites-moi quand Git est installé et le repository créé, je vous guide pour la suite !**
+## 📋 CHECKLIST
 
+- [ ] Repository GitHub cree
+- [ ] Code pushe sur GitHub
+- [ ] Connecte a AWS Console
+- [ ] App Amplify creee
+- [ ] GitHub connecte
+- [ ] Variables d'environnement configurees
+- [ ] Build reussi
+- [ ] Site accessible sur URL temporaire
+- [ ] Domaine configure (optionnel)
 
+---
+
+## 📚 DOCUMENTATION
+
+- **Guide rapide** : `DEPLOIEMENT_RAPIDE.md`
+- **Guide immediat** : `DEPLOIEMENT_IMMEDIAT.md`
+- **Guide complet** : `DEPLOIEMENT_COMPLET.md`
+- **Script automatique** : `.\scripts\deploy-amplify.ps1`
+
+---
+
+## 🎯 ACTION IMMEDIATE
+
+**Commencez maintenant :**
+
+1. Creer le repository GitHub : https://github.com/new
+2. Executer : `.\scripts\setup-github.ps1`
+3. Suivre : `DEPLOIEMENT_IMMEDIAT.md` pour AWS Amplify
+
+---
+
+**Tout est pret pour le deploiement !**
