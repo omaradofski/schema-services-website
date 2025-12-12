@@ -1,0 +1,15 @@
+# Fichier de mapping des redirections 301
+# Format: ancienne_url|nouvelle_url
+# Une ligne par redirection
+
+# Exemples (à remplacer par les vraies URLs):
+# /old-page|/new-page
+# /produit/caneco|/offre-caneco
+# /contact|/contactez-nous
+
+# Instructions:
+# 1. Compléter ce fichier avec toutes les URLs du site Odoo
+# 2. Exécuter le script scripts/import-redirects.js pour générer les redirections
+# 3. Les redirections seront ajoutées automatiquement dans next.config.js
+
+

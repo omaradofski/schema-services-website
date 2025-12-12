@@ -1,0 +1,7 @@
+/about-us|/a-propos|À propos | schemaservices.fr
+/shop/cart|/panier|Shopping Cart | schemaservices.fr
+/shop/schemas-moins-de-100-m2-6|/produits/schemas-moins-de-100-m2|schémas Moins de 100 m² | schemaservices.fr
+/cgv|/conditions-generales|CGV | schemaservices.fr
+/privacy|/confidentialite|Politique vie privée | schemaservices.fr
+/shop/schemas-100-200-m2-8|/produits/schemas-100-200-m2|schémas 100 – 200 m² | schemaservices.fr
+/shop/schemas-200-a-350-m2-9|/produits/schemas-200-a-350-m2|schémas 200 à 350 m² | schemaservices.fr

@@ -1,0 +1,17 @@
+https://www.schemaservices.fr
+https://www.schemaservices.fr/
+https://www.schemaservices.fr/about-us
+https://www.schemaservices.fr/blog
+https://www.schemaservices.fr/blog/success-stories-5
+https://www.schemaservices.fr/cgv
+https://www.schemaservices.fr/contact
+https://www.schemaservices.fr/privacy
+https://www.schemaservices.fr/rgpd
+https://www.schemaservices.fr/shop/cart
+https://www.schemaservices.fr/shop/schemas-100-200-m2-8
+https://www.schemaservices.fr/shop/schemas-200-a-350-m2-9
+https://www.schemaservices.fr/shop/schemas-moins-de-100-m2-6
+https://www.schemaservices.fr/web/assets/3/6c0f969/web.assets_frontend.min.css
+https://www.schemaservices.fr/web/image/website/3/favicon
+https://www.schemaservices.fr/web/login
+https://www.schemaservices.fr/web/static/src/libs/fontawesome/fonts/fontawesome-webfont.woff2
